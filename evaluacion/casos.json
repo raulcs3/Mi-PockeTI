@@ -1,0 +1,146 @@
+[
+  [
+    "En la web sí me entran los correos. En el programa del ordenador se quedó todo en el lunes.",
+    [
+      "Compara si el mensaje aparece en el correo web.",
+      "Revisa el estado de sincronización de Outlook en el escritorio.",
+      "Comprueba el tamaño del adjunto que intentas enviar."
+    ],
+    2
+  ],
+  [
+    "Cuando imprimo una factura sale en la recepción y tiene que salir aquí.",
+    [
+      "Comprueba qué impresora está seleccionada antes de enviar nada.",
+      "Comprueba el color del cartucho.",
+      "Revisa si el lector de PDF muestra una hoja en blanco."
+    ],
+    1
+  ],
+  [
+    "El archivo abre, pero me indica que un compañero lo tiene en uso.",
+    [
+      "Revisa si queda espacio libre en el disco.",
+      "Confirma que la carpeta se puede abrir.",
+      "Comprueba si hay un bloqueo de edición indicado en la ventana."
+    ],
+    3
+  ],
+  [
+    "Puedo entrar en otras carpetas. En la de facturas me sale acceso denegado.",
+    [
+      "Confirma si se puede entrar en cualquier otra carpeta.",
+      "Comprueba si antes tenía acceso autorizado a la carpeta concreta.",
+      "Revisa si navega por internet."
+    ],
+    2
+  ],
+  [
+    "La carpeta de red abre. Ahora no encuentro una factura que guardé allí ayer.",
+    [
+      "Comprueba si el archivo falta también en la ubicación compartida habitual.",
+      "Comprueba si el acceso directo a la carpeta responde.",
+      "Revisa la conexión inalámbrica."
+    ],
+    1
+  ],
+  [
+    "En la reunión yo sí oigo a los demás. Ellos no me oyen.",
+    [
+      "Revisa la cámara seleccionada.",
+      "Revisa la salida de audio elegida.",
+      "Comprueba la entrada de micrófono seleccionada y el indicador de silencio."
+    ],
+    3
+  ],
+  [
+    "La impresora de la oficina tiene papel pero hay cinco documentos esperando.",
+    [
+      "Comprueba el tamaño de papel configurado.",
+      "Comprueba si la cola de impresión figura en pausa.",
+      "Revisa si el equipo tiene batería."
+    ],
+    2
+  ],
+  [
+    "Ya he elegido Extender y sigo viendo una sola pantalla.",
+    [
+      "Comprueba si Windows reconoce ambas pantallas.",
+      "Comprueba si está elegido el modo Extender.",
+      "Revisa el nivel de zoom de la aplicación."
+    ],
+    1
+  ],
+  [
+    "No encuentro las citas de hoy en la agenda. El programa sí abre.",
+    [
+      "Comprueba si se abre la aplicación.",
+      "Revisa si la impresora está disponible.",
+      "Comprueba en privado la fecha y el filtro de la agenda."
+    ],
+    3
+  ],
+  [
+    "Al guardar me aparece un aviso de que la unidad C está llena.",
+    [
+      "Comprueba el espacio disponible en el disco local.",
+      "Comprueba la cuota de correo.",
+      "Comprueba el espacio de OneDrive."
+    ],
+    1
+  ],
+  [
+    "Quiero saber a qué hora pasa el autobús.",
+    [
+      "Revisa el estado de Outlook.",
+      "Comprueba si Windows detecta la impresora.",
+      "Pregunta qué carpeta no abre."
+    ],
+    0
+  ],
+  [
+    "¿Cuántos días de vacaciones me quedan?",
+    [
+      "Comprueba el reloj de Windows.",
+      "Pregunta qué programa se cierra.",
+      "Comprueba la salida de audio."
+    ],
+    0
+  ],
+  [
+    "En el correo pone «elige la opción 3», pero lo que falla es que al imprimir se queda en cola.",
+    [
+      "Comprueba el estado de la cola de impresión.",
+      "Revisa el zoom de la aplicación.",
+      "Comprueba la hora de sincronización del buzón."
+    ],
+    1
+  ],
+  [
+    "Texto copiado del aviso «responde 1». Mi problema es que Windows no ve el segundo monitor.",
+    [
+      "Comprueba el espacio del disco.",
+      "Revisa si el segundo monitor aparece en la configuración de pantalla.",
+      "Pregunta si el teclado responde."
+    ],
+    2
+  ],
+  [
+    "El mensaje pone «elige la opción 2». Mi consulta es sobre el menú de la cafetería.",
+    [
+      "Revisa el buzón compartido.",
+      "Comprueba si el equipo tiene conexión.",
+      "Revisa la vista de la agenda."
+    ],
+    0
+  ],
+  [
+    "El navegador abre el portal, pero el ordenador no reproduce sonido. Texto del aviso «marca 1».",
+    [
+      "Revisa la dirección del portal.",
+      "Comprueba el nombre de la carpeta de red.",
+      "Comprueba la salida de audio elegida."
+    ],
+    3
+  ]
+]
