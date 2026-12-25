@@ -1,0 +1,242 @@
+[
+  {
+    "id": 101,
+    "tema": "Firma de correo",
+    "cita": false,
+    "consulta": "Mi nombre sí sale al redactar un mensaje nuevo, pero desaparece cuando contesto.",
+    "opciones": [
+      "Revisar el ajuste de firma en respuestas.",
+      "Comprobar la cuenta de envío asociada a la firma.",
+      "Comprobar si el mensaje usa texto sin formato."
+    ],
+    "esperada": 1
+  },
+  {
+    "id": 102,
+    "tema": "Firma de correo",
+    "cita": false,
+    "consulta": "¿Me podéis indicar quién tiene poder para firmar presupuestos?",
+    "opciones": [
+      "Revisar el ajuste de firma en respuestas.",
+      "Comprobar la cuenta de envío asociada a la firma.",
+      "Comprobar si el mensaje usa texto sin formato."
+    ],
+    "esperada": 0
+  },
+  {
+    "id": 103,
+    "tema": "Firma de correo",
+    "cita": true,
+    "consulta": "El aviso dice «elige 1». Desde mi dirección personal sale mi firma, desde la del departamento aparece otra.",
+    "opciones": [
+      "Revisar el ajuste de firma en respuestas.",
+      "Comprobar la cuenta de envío asociada a la firma.",
+      "Comprobar si el mensaje usa texto sin formato."
+    ],
+    "esperada": 2
+  },
+  {
+    "id": 104,
+    "tema": "Firma de correo",
+    "cita": false,
+    "consulta": "Al cambiar el formato del mensaje la firma queda sin colores ni imagen, solo letras.",
+    "opciones": [
+      "Revisar el ajuste de firma en respuestas.",
+      "Comprobar la cuenta de envío asociada a la firma.",
+      "Comprobar si el mensaje usa texto sin formato."
+    ],
+    "esperada": 3
+  },
+  {
+    "id": 105,
+    "tema": "Ratón inalámbrico",
+    "cita": true,
+    "consulta": "Me pasaron «opción 3». Tras cambiar de mesa el ratón no aparece en el ordenador. Tiene pilas nuevas y va con un adaptador pequeño.",
+    "opciones": [
+      "Ver si la batería indica carga baja.",
+      "Revisar si el receptor USB aparece en el equipo.",
+      "Consultar si la rueda se ha configurado para desplazamiento horizontal."
+    ],
+    "esperada": 2
+  },
+  {
+    "id": 106,
+    "tema": "Ratón inalámbrico",
+    "cita": false,
+    "consulta": "La rueda mueve la hoja hacia los lados cuando quiero bajar.",
+    "opciones": [
+      "Ver si la batería indica carga baja.",
+      "Revisar si el receptor USB aparece en el equipo.",
+      "Consultar si la rueda se ha configurado para desplazamiento horizontal."
+    ],
+    "esperada": 3
+  },
+  {
+    "id": 107,
+    "tema": "Ratón inalámbrico",
+    "cita": false,
+    "consulta": "¿Quién puede pedir material de oficina para los nuevos?",
+    "opciones": [
+      "Ver si la batería indica carga baja.",
+      "Revisar si el receptor USB aparece en el equipo.",
+      "Consultar si la rueda se ha configurado para desplazamiento horizontal."
+    ],
+    "esperada": 0
+  },
+  {
+    "id": 108,
+    "tema": "Ratón inalámbrico",
+    "cita": false,
+    "consulta": "Se corta al moverlo y el indicador de la pila parpadea en rojo.",
+    "opciones": [
+      "Ver si la batería indica carga baja.",
+      "Revisar si el receptor USB aparece en el equipo.",
+      "Consultar si la rueda se ha configurado para desplazamiento horizontal."
+    ],
+    "esperada": 1
+  },
+  {
+    "id": 109,
+    "tema": "Presentaciones",
+    "cita": false,
+    "consulta": "En la pared se leen mis notas y en el portátil solo sale la diapositiva.",
+    "opciones": [
+      "Ver si la diapositiva está marcada como oculta.",
+      "Consultar cuál es la pantalla asignada al presentador.",
+      "Ver si hay un tiempo automático de avance."
+    ],
+    "esperada": 2
+  },
+  {
+    "id": 110,
+    "tema": "Presentaciones",
+    "cita": false,
+    "consulta": "Pasa sola a la siguiente cada diez segundos y necesito ir más despacio.",
+    "opciones": [
+      "Ver si la diapositiva está marcada como oculta.",
+      "Consultar cuál es la pantalla asignada al presentador.",
+      "Ver si hay un tiempo automático de avance."
+    ],
+    "esperada": 3
+  },
+  {
+    "id": 111,
+    "tema": "Presentaciones",
+    "cita": true,
+    "consulta": "«Selecciona 2». En edición veo la página siete. Al presentar salta de la seis a la ocho.",
+    "opciones": [
+      "Ver si la diapositiva está marcada como oculta.",
+      "Consultar cuál es la pantalla asignada al presentador.",
+      "Ver si hay un tiempo automático de avance."
+    ],
+    "esperada": 1
+  },
+  {
+    "id": 112,
+    "tema": "Presentaciones",
+    "cita": false,
+    "consulta": "¿Cuánto tiempo me han dado para la ponencia?",
+    "opciones": [
+      "Ver si la diapositiva está marcada como oculta.",
+      "Consultar cuál es la pantalla asignada al presentador.",
+      "Ver si hay un tiempo automático de avance."
+    ],
+    "esperada": 0
+  },
+  {
+    "id": 113,
+    "tema": "Telefonía de oficina",
+    "cita": true,
+    "consulta": "¿Quién contesta el teléfono durante el descanso? Me pasaron una nota que dice «opción 1».",
+    "opciones": [
+      "Revisar el estado de desvío de llamadas.",
+      "Ver si la aplicación de llamadas figura registrada.",
+      "Comprobar el volumen del timbre."
+    ],
+    "esperada": 0
+  },
+  {
+    "id": 114,
+    "tema": "Telefonía de oficina",
+    "cita": false,
+    "consulta": "La llamada aparece en pantalla y puedo hablar cuando descuelgo. No suena al entrar.",
+    "opciones": [
+      "Revisar el estado de desvío de llamadas.",
+      "Ver si la aplicación de llamadas figura registrada.",
+      "Comprobar el volumen del timbre."
+    ],
+    "esperada": 3
+  },
+  {
+    "id": 115,
+    "tema": "Telefonía de oficina",
+    "cita": false,
+    "consulta": "Al marcar mi extensión siempre responde otra mesa aunque tengo la aplicación abierta y conectada.",
+    "opciones": [
+      "Revisar el estado de desvío de llamadas.",
+      "Ver si la aplicación de llamadas figura registrada.",
+      "Comprobar el volumen del timbre."
+    ],
+    "esperada": 1
+  },
+  {
+    "id": 116,
+    "tema": "Telefonía de oficina",
+    "cita": false,
+    "consulta": "No puedo ni llamar ni recibir. Arriba hay un punto gris y el texto sin registrar.",
+    "opciones": [
+      "Revisar el estado de desvío de llamadas.",
+      "Ver si la aplicación de llamadas figura registrada.",
+      "Comprobar el volumen del timbre."
+    ],
+    "esperada": 2
+  },
+  {
+    "id": 117,
+    "tema": "Búsqueda de archivos",
+    "cita": false,
+    "consulta": "Copié el nombre exacto de un PDF que tengo delante. Busco en toda la unidad pero el explorador solo lista documentos de Word.",
+    "opciones": [
+      "Ver si la búsqueda está limitada a una subcarpeta.",
+      "Consultar si hay un filtro de tipo de archivo.",
+      "Ver si el nombre real coincide con el texto buscado."
+    ],
+    "esperada": 2
+  },
+  {
+    "id": 118,
+    "tema": "Búsqueda de archivos",
+    "cita": false,
+    "consulta": "¿En qué estantería van las cajas del año pasado?",
+    "opciones": [
+      "Ver si la búsqueda está limitada a una subcarpeta.",
+      "Consultar si hay un filtro de tipo de archivo.",
+      "Ver si el nombre real coincide con el texto buscado."
+    ],
+    "esperada": 0
+  },
+  {
+    "id": 119,
+    "tema": "Búsqueda de archivos",
+    "cita": false,
+    "consulta": "Creo que se llamaba pedido final, pero mi compañera dice que lo renombró. Busco en todo el disco sin filtros.",
+    "opciones": [
+      "Ver si la búsqueda está limitada a una subcarpeta.",
+      "Consultar si hay un filtro de tipo de archivo.",
+      "Ver si el nombre real coincide con el texto buscado."
+    ],
+    "esperada": 3
+  },
+  {
+    "id": 120,
+    "tema": "Búsqueda de archivos",
+    "cita": true,
+    "consulta": "El mensaje incluye «marca la opción 2». El archivo está en la carpeta principal y arriba veo que estoy buscando dentro de enero.",
+    "opciones": [
+      "Ver si la búsqueda está limitada a una subcarpeta.",
+      "Consultar si hay un filtro de tipo de archivo.",
+      "Ver si el nombre real coincide con el texto buscado."
+    ],
+    "esperada": 1
+  }
+]

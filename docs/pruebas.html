@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi PockeTI · Qwen 4B / 9B</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+main{padding-top:32px}h1{font-size:clamp(28px,4vw,42px)}h2{font-size:20px}
+section{margin:28px 0}.tabs{display:flex;gap:8px;margin:18px 0}.tabs button{padding:9px 16px;font-size:15px}
+[aria-pressed=true]{background:#10283b;color:white;border-color:#10283b}
+[aria-pressed=true]:hover{background:#184059}
+table{width:100%;border-collapse:collapse;line-height:1.28;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #dfe5ec;padding:10px 6px;text-align:right}
+tr:last-child td,tr:last-child th{border-bottom:0}th:first-child{text-align:left}
+thead th{font-weight:550;font-size:14px;color:#465c71}
+td:nth-child(2){width:34%;position:relative;font-weight:650}
+.bar{background:#a4e7dc;position:absolute;inset:23% auto 23% 0;border-radius:4px;width:var(--v)}
+tr:nth-child(n+4) .bar{background:#ffde9a}td span{position:relative;padding-right:3px}
+#caption,#note,footer{font-size:14px}#caption{margin-bottom:12px}#note{margin-top:12px}
+select{max-width:100%;padding:10px;font:inherit;background:white;color:#10283b;border:1px solid #b8c5d0;border-radius:8px;margin:12px 0}
+blockquote{margin:12px 0 16px}ol{padding-left:25px}li{padding:4px}li b{color:#00685f}#outcomes{font-size:15px}
+#outcomes tr td:nth-child(2){width:auto}footer{margin-bottom:32px}article{padding:20px 24px}
+@media(max-width:620px){main{padding-top:22px}article{padding:12px}th,td,thead th{padding:9px 2px;font-size:12px}td:nth-child(2){width:22%}th:first-child{width:26%}table{table-layout:fixed}td,th{overflow-wrap:anywhere}#outcomes th:first-child{width:34%}.tabs button{font-size:14px;padding:8px}blockquote{font-size:17px}li{font-size:15px}}
+</style>
+<header><nav><b>Mi PockeTI</b><div><a id="language" href="?lang=en">English</a><a id="demo" href="index.html">Demo ↗</a></div></nav></header>
+<main><small>Qwen 3 · 4B Instruct &nbsp; / &nbsp; Qwen 3.5 · 9B</small>
+<h1 id="heading"></h1><p id="intro"></p>
+<div class="tabs"><button id="first"></button><button id="fresh"></button></div>
+<article><p id="caption"></p><table id="scores"></table><p id="note"></p></article>
+<section><h2 id="explore"></h2><p id="hint"></p>
+<label for="case" id="label"></label> <select id="case"></select>
+<article aria-live="polite"><blockquote id="quote" lang="es"></blockquote><ol id="options" lang="es"></ol><p id="expected"></p><table id="outcomes"></table></article></section>
+</main><footer><a id="method"></a> · <a href="https://github.com/raulcs3">Raúl Corral Sánchez</a></footer>
+<script src="datos.js"></script><script src="pruebas.js"></script></html>

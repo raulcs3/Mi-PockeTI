@@ -1,5 +1,7 @@
 # ¿Qué aporta el prompt guiado?
 
+Ensayo inicial de 16 casos · [Ver el segundo experimento con 120 consultas y dos modelos](contrastes/README.md)
+
 Probé el mismo modelo local con dos instrucciones y los mismos 16 casos ficticios. En cada caso el modelo debía elegir una entre tres comprobaciones o devolver 0 si ninguna encajaba. La respuesta esperada se fijó antes de ejecutar la comparación. El script no se la envía al modelo.
 
 | Grupo | Prompt breve | Prompt guiado |
