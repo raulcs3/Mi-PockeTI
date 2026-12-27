@@ -1,0 +1,50 @@
+folderwrite|El parte se abre desde la carpeta común y si lo guardo en el escritorio sí me deja, allí no.
+smb|Me sale acceso denegado al entrar en la carpeta de red de administración, al resto le va.
+networkfile|De la carpeta compartida ha desaparecido la hoja de turnos, los otros documentos siguen ahí.
+mapdrive|Antes en Este equipo salía la unidad de red con la letra R y ya no la veo.
+locked|Al modificar la tarifa dice que otro usuario tiene el archivo en uso. Estamos todos fuera del Excel.
+readOnly|Cada vez que abro la plantilla me sale arriba solo lectura y no puedo escribir.
+longpath|Al copiar la carpeta de expedientes Windows dice que la ruta de destino es demasiado larga.
+zip|Al extraer todo del fichero zip se queda a medias y da error.
+disk|Me sale una franja roja en el disco C y no queda espacio para descargar el informe.
+cloudquota|El portátil tiene 80 gigas libres y aun así OneDrive me pone almacenamiento lleno.
+cloudpause|El icono de OneDrive tiene dos rayas y dice que la sincronización está en pausa.
+mailquota|Me han avisado de que mi buzón de correo está lleno, pero borré un montón de fotos del PC.
+mailoffline|Puedo consultar la agenda por internet pero abajo en Outlook pone trabajando sin conexión.
+outbox|Entran mensajes de clientes pero mis respuestas se quedan en la bandeja de salida.
+findmail|En Outlook tengo el correo delante pero al buscarlo por asunto salen cero resultados.
+sharedmail|Mi correo abre bien y en el lateral ya no aparece el buzón compartido de recepción.
+mailalert|Desde el lunes recibo los correos pero no salta el aviso en la esquina de Windows.
+att|Puedo guardar el adjunto y abrirlo, lo que falla es la vista previa en Outlook.
+display|Tras cambiar de mesa Windows no detecta el segundo monitor, el principal funciona.
+rotate|Mi escritorio se ve de lado desde que pasé un paño por el teclado.
+camera|En la videollamada me escuchan pero Teams no encuentra la cámara del portátil.
+mic|Los compañeros de Teams me ven pero dicen que no les llega mi voz. Yo los escucho bien.
+headset|Con los altavoces del equipo oigo el vídeo y con los auriculares no se oye nada.
+teamecho|En Teams me dicen que me oyen dos veces con unos segundos de diferencia.
+present|En la reunión consigo hablar y ver a todos pero no me deja compartir pantalla en Teams.
+numpad|Los números de encima de las letras van pero los del teclado de la derecha no escriben.
+defaultapp|Al hacer doble clic en una factura PDF se abre en el navegador en vez de en el lector de antes.
+desktopicons|Aparece la foto de fondo y la barra de abajo pero ni un solo icono en el escritorio.
+remoteclip|En mi ordenador puedo copiar y pegar, al pasar texto al escritorio remoto no pega nada.
+remoteblack|Me pide las claves del escritorio remoto y al conectar solo aparece un fondo negro.
+remoteprint|Desde el escritorio remoto no veo mi impresora, fuera de la sesión imprimo sin problema.
+defprint|Si no cambio nada al imprimir se va a la máquina del pasillo en vez de a la de mi mesa.
+queue|En la cola de impresión sigue saliendo el informe de esta mañana y se han quedado pendientes los demás.
+pdfprint|El Word sale perfecto por esa impresora, los PDF en cambio dan error al imprimir.
+scanner|Desde este puesto puedo imprimir pero al escanear pone que no encuentra el escáner.
+scanblank|La multifunción guarda el escaneo pero al abrirlo todas las páginas están en blanco.
+scanfile|El escáner termina sin errores, lo que no sé es en qué carpeta ha guardado el archivo.
+net|En recepción y en los despachos nos hemos quedado todos sin Internet al mismo tiempo.
+website|Abro cualquier web salvo la del proveedor que se queda cargando hasta que da error.
+dropwifi|Cada diez minutos pierdo la conexión wifi y vuelve sola al rato, con el cable no pasa.
+vpninside|Desde casa la VPN sale conectada y navego bien, pero no abre la intranet de la empresa.
+certwarn|El navegador me avisa de que la conexión no es privada cuando entro al portal de pedidos.
+clientcert|La sede electrónica pide elegir certificado digital y mi certificado no sale en la lista.
+bitlocker|Al encender aparece una pantalla azul de BitLocker y solicita una clave de recuperación.
+format|Al conectar el pendrive Windows dice que tengo que formatearlo para usarlo. Ahí están los informes.
+unknownlogin|Estoy comiendo y el móvil no para de pedirme que apruebe un inicio de sesión que yo no he hecho.
+leak|He mandado por error el fichero con datos de clientes a otra dirección y me acabo de dar cuenta.
+remoteScam|Me ha llamado alguien diciendo que es de soporte y quiere que instale un programa para darle acceso remoto. No he pedido ayuda.
+damage|He volcado el café encima del portátil y algunas teclas ya no responden.
+dental|El programa de radiografías abre la ficha pero no reconoce el sensor del gabinete.
