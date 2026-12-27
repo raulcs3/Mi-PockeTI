@@ -1,6 +1,6 @@
 # Mi PockeTI
 
-[Español](README.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android and Windows · RC15
+[Español](README.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android and Windows · RC16
 
 **A pocket guide for handling IT support calls.**
 
@@ -52,15 +52,13 @@ The [tools](capturas/tools-en.png) also help me put numbers in context. If someo
 
 ### 1. Did the right guide open?
 
-“None of the computers at the clinic have internet access” used to open the dental software guide. The word *clinic* carried too much weight.
+When a caller has finished scanning and can’t find the PDF, I want to know where it was saved. An earlier version sent me to check the scanner.
 
-I ran the same 150 Spanish descriptions through two versions. RC14 opened the expected guide directly in **117** cases. After fixing mistakes, RC15 got **147** direct matches and offered a choice in the other three. I used these examples to tune the rules.
+I fixed [11 misses in RC15](evaluacion/reserva/README.en.md) and seven more in the next batch. Then I tested both versions on the same **50 new fictional calls**. I wrote down the expected guide before testing. RC15 opened it on **41 of 50 calls**, RC16 on **46 of 50**.
 
-**What about new calls?** I wrote down the expected guide for [50 fresh cases](evaluacion/reserva/README.en.md) before testing. **39** opened the expected guide, ten opened another one and one had no suggestion. One caller had already scanned a document and wanted to find the file. The app pointed to the scanner instead.
+One miss confused OneDrive storage with space on the computer. This measures the first guide selected. It doesn’t tell me whether the caller could get back to work.
 
-Both tests measure the first step. Real-world resolution rates are still unknown.
-
-[Compare versions](https://raulcs3.github.io/Mi-PockeTI/en.html#resultados) · [Check the 150 cases and recalculate the totals](evaluacion/rc15/README.en.md)
+[Inspect the four misses and recount the results](evaluacion/rc16/README.en.md) · [Earlier comparison](evaluacion/rc15/README.en.md)
 
 ### 2. What happens when I give Qwen more instructions?
 

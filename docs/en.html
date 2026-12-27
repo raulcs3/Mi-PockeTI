@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="styles.css?v=16">
 <body class="demo"><header><nav><b><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ffdb8d"/><path d="M16 10Q13 7 7 9V21Q13 20 16 23Q19 20 25 21V9Q19 7 16 10V23" fill="none" stroke="#10283b" stroke-width="2" stroke-linejoin="round"/></svg>Mi PockeTI</b><div><a id="lang" lang="es" hreflang="es" href="index.html">Español</a><a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/README.en.md">Project ↗</a></div></nav></header>
 <main>
-<small>IT support · RC15</small>
+<small>IT support · RC16</small>
 <h1>What would you ask next?</h1>
 <p>Describe a fictional issue or choose one of five examples.</p>
 <form id="queryForm" autocomplete="off">
@@ -30,19 +30,17 @@
 <details id="trail"><summary id="trailLabel"></summary><ol id="history"></ol><button class="sub" id="copy"></button></details>
 </article></div>
 <section class="bench" id="resultados">
-<div><small>Rule evaluation</small><h2>What about new calls?</h2>
-<p>Did the expected guide open directly? In three cases RC15 offered several options, including the correct one. The fictional calls were reused to fix errors. This test does not measure issue resolution.</p>
-<a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/rc15/README.en.md">Inspect the calls and method ↗</a></div>
-<div class="metric"><strong>RC14 <span>117 / 150</span></strong><div class="track"><div style="width:78%"></div></div>
-<strong>RC15 <span>147 / 150</span></strong><div class="track"><div style="width:98%"></div></div>
-<small>Local routing in the browser. The Qwen evaluation is reported separately.</small></div>
+<div><small>Full app · 50 simulated calls</small><h2>Which guide opens first?</h2>
+<p>I tried the same 50 new descriptions in both versions. I wrote down the expected guide first. RC16 matched five more calls.</p>
+<a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/rc16/README.en.md">See all 50 calls and recount the results ↗</a></div>
+<div class="metric"><strong>RC15 <span>41 / 50</span></strong><div class="track"><div style="width:82%"></div></div>
+<strong>RC16 <span>46 / 50</span></strong><div class="track"><div style="width:92%"></div></div>
+<small>This tests the first guide picked by local rules. The demo has its own rules.</small></div>
 </section>
-<section class="holdout">
-<div><small>50 unseen calls · RC15 app</small><h2>39 opened the expected guide</h2>
-<p>I wrote down the expected guide before testing. Ten opened a different guide and one found none. One caller could access every website except a supplier’s portal. The app found no guide.</p>
-<a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/reserva/README.en.md">Read all 50 cases and 11 misses ↗</a></div>
-<p>Both tests measure initial guide selection in the full app on fictional examples. The demo above uses separate rules.</p>
-</section>
+<section class="holdout"><div><small>One remaining miss</small>
+<h2>Which storage is full?</h2>
+<p>A caller had over 100 GB free on the computer, but OneDrive had run out of space. The app suggested checking the local disk.</p></div>
+<p>The result measures the first step, not incident resolution. The Qwen experiment is separate.</p></section>
 <section class="video" id="video"><small>Walkthrough</small><h2>A call from start to finish</h2>
 <video controls playsinline preload="none" poster="video-en.jpg" src="demo-en.mp4" aria-label="Silent walkthrough with English text"></video>
 <p>Silent video. The caller can open a folder but cannot save. The technician identifies a long path, checks the destination with permission and asks for confirmation before closing.</p></section>

@@ -1,0 +1,51 @@
+id,frase,esperada,rc15,rc16
+1,Al abrir la carpeta compartida de presupuestos me sale que no tengo permisos para acceder. Mis compañeros entran.,smb,smb,smb
+2,Puedo abrir las hojas de la carpeta de red pero no me deja guardar ninguna modificación.,folderwrite,folderwrite,folderwrite
+3,Ha desaparecido un documento de la carpeta compartida. Los demás archivos siguen en su sitio.,networkfile,networkfile,networkfile
+4,Me falta la unidad de red con la que trabajamos en administración desde que he iniciado sesión.,mapdrive,mapdrive,mapdrive
+5,Al abrir el listado de material me indica que el archivo está en uso por otra persona.,locked,locked,locked
+6,El contrato se ha abierto en modo de solo lectura y no puedo modificarlo.,readOnly,readOnly,readOnly
+7,Windows me avisa de que la ruta de destino es demasiado larga al mover unos informes.,longpath,longpath,longpath
+8,Intento descomprimir el ZIP que nos envió el proveedor y se interrumpe con un error.,zip,zip,zip
+9,Antes los PDF se abrían con Adobe y ahora se me abren con Edge al hacer doble clic.,defaultapp,none,defaultapp
+10,Necesito espacio para actualizar el programa y tengo el disco C lleno.,disk,updatefull,updatefull
+11,OneDrive indica que no queda espacio de almacenamiento aunque en mi equipo me quedan más de cien gigas.,cloudquota,disk,disk
+12,Los cambios no se han subido y junto a la nube de OneDrive pone sincronización en pausa.,cloudpause,cloudpause,cloudpause
+13,Outlook me avisa de que se ha llenado el buzón y no voy a poder mandar más mensajes.,mailquota,mail,mail
+14,Recibo los correos con normalidad pero hay varios mensajes atascados en la bandeja de salida.,outbox,outbox,outbox
+15,Tengo internet y puedo entrar al correo por la web. En el Outlook de Windows sale trabajando sin conexión.,mailoffline,mailoffline,mailoffline
+16,"En Outlook puedo leer el correo de confirmación, pero si busco por el asunto no lo encuentra.",findmail,signature,findmail
+17,"Ha desaparecido el buzón compartido de pedidos en Outlook, el mío sigue en su sitio.",sharedmail,sharedmail,sharedmail
+18,Outlook muestra un error en la vista previa del archivo adjunto aunque me permite descargarlo.,att,att,att
+19,Siguen llegando mensajes a Outlook pero ya no me avisa cuando entra un correo nuevo.,mailalert,mailalert,mailalert
+20,"Abren todas las páginas excepto la de nuestro distribuidor, que lleva toda la mañana sin cargar.",website,none,website
+21,Nos hemos quedado sin Internet en todos los puestos de la oficina y no podemos abrir ninguna web.,net,net,net
+22,En el portátil no aparece la red wifi de la oficina pero en el móvil sí la veo.,wifi,wifi,wifi
+23,La conexión wifi se pierde cada pocos minutos y tengo que conectarme de nuevo.,dropwifi,dropwifi,dropwifi
+24,La VPN conecta bien desde casa pero no puedo entrar en la intranet.,vpninside,vpninside,vpninside
+25,En la web del banco el navegador pone que la conexión no es privada y me bloquea el acceso.,certwarn,certwarn,certwarn
+26,El móvil me pide confirmar un inicio de sesión que yo no he solicitado.,unknownlogin,mfa,unknownlogin
+27,"Han llamado a recepción presentándose como soporte para pedir acceso remoto al PC, nadie había solicitado asistencia.",remoteScam,remoteScam,remoteScam
+28,He enviado por equivocación una factura con datos personales a otro cliente.,leak,leak,leak
+29,Hoy al iniciar Windows sale BitLocker y me pide una clave de recuperación que no tengo.,bitlocker,bitlocker,bitlocker
+30,He recibido un correo sospechoso que dice que tengo que entrar en un enlace para validar mi contraseña.,phish,phish,phish
+31,El segundo monitor no lo detecta Windows desde que conecté el portátil a la base.,display,display,display
+32,La imagen de la pantalla me aparece girada noventa grados y no sé cómo ponerla normal.,rotate,rotate,rotate
+33,Han desaparecido los accesos directos del escritorio pero puedo abrir los programas desde Inicio.,desktopicons,desktopicons,desktopicons
+34,"El teclado funciona salvo los números del lado derecho, que no responden.",numpad,keyboard,keyboard
+35,Oigo bien por los altavoces pero por los auriculares no se oye absolutamente nada.,headset,audio,headset
+36,"No se oye ningún sonido en Windows, ni una notificación ni un vídeo.",audio,audio,audio
+37,En la llamada de Teams yo los oigo a todos y a mí no me escucha nadie.,mic,mic,mic
+38,"En Teams mis compañeros dicen que oyen mi voz dos veces, les hace eco.",teamecho,teamecho,teamecho
+39,En la reunión de Teams me sale que no se encuentra la cámara y no puedo activar el vídeo.,camera,camera,camera
+40,Teams no me deja compartir pantalla en la sesión con el proveedor.,present,present,present
+41,Al imprimir siempre me selecciona otra impresora y tengo que cambiarla a mano.,defprint,defprint,defprint
+42,La impresora de administración ha desaparecido de la lista de impresoras y ya no puedo seleccionarla.,missingprint,missingprint,missingprint
+43,"Solo falla al imprimir archivos PDF, con un documento de Word sale bien.",pdfprint,pdfprint,pdfprint
+44,Hay un trabajo bloqueado en la cola de impresión y no salen los siguientes.,queue,queue,queue
+45,He escaneado varias hojas y no sé dónde se ha guardado el archivo resultante.,scanfile,scanfile,scanfile
+46,La multifunción escanea el contrato pero cuando abro el PDF salen las páginas en blanco.,scanblank,scanblank,scanblank
+47,Puedo imprimir con el equipo de recepción pero Windows no detecta el escáner.,scanner,scanner,scanner
+48,Puedo copiar y pegar en Windows pero al pasar al escritorio remoto no funciona el portapapeles.,remoteclip,remoteclip,remoteclip
+49,En el escritorio remoto no me aparece la impresora que sí veo en mi equipo local.,remoteprint,remoteprint,remoteprint
+50,El programa de radiografías no reconoce el sensor que tenemos conectado en esta sala.,dental,dental,dental

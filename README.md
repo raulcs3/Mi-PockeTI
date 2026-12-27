@@ -1,6 +1,6 @@
 # Mi PockeTI
 
-[English](README.en.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android y Windows · RC15
+[English](README.en.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android y Windows · RC16
 
 **Una guía para tener a mano mientras atiendes una llamada de soporte informático.**
 
@@ -52,15 +52,13 @@ También dejé a mano [las herramientas de consulta](capturas/tools-es.png). Por
 
 ### 1. ¿Entiende lo que me están contando?
 
-«No hay Internet en ninguno de los ordenadores de la clínica» acabó en la guía del programa dental. La palabra *clínica* pesó más que el problema que estaban describiendo.
+Si me dicen que el escáner ha terminado pero no encuentran el PDF, me interesa saber dónde se ha guardado. La primera versión que probé se empeñaba en revisar el escáner.
 
-Probé las mismas 150 frases en dos versiones. La RC14 abrió directamente la guía prevista en **117**. Después de corregir los fallos, la RC15 acertó directamente en **147**. En las otras tres pidió elegir entre varias opciones. Esas frases ya las había usado para ajustar las reglas.
+Corregí los [11 fallos que encontré en la RC15](evaluacion/reserva/README.md) y otros siete que aparecieron después. Para saber si había mejorado, reservé **50 frases distintas** y apunté qué guía esperaba antes de pasar la prueba. Con las mismas frases, RC15 abrió la guía prevista en **41 de 50** y RC16 en **46 de 50**.
 
-**¿Y con frases que no había usado para corregir la app?** Preparé [50 casos nuevos](evaluacion/reserva/README.md) y dejé apuntado qué guía esperaba antes de probarlos. Acertó a la primera en **39**. En diez eligió otra guía y en uno no propuso ninguna. Por ejemplo, a una persona que ya había escaneado un documento le interesaba saber dónde se había guardado. La app la llevó a comprobar el escáner.
+Todavía confunde, por ejemplo, el espacio disponible en OneDrive con el que queda en el ordenador. Esta prueba mide el primer paso de una llamada ficticia. Para saber si se resolvió el problema habría que seguirla hasta el final.
 
-Ambas pruebas miden si la app me orienta al empezar. Para saber si resolví la incidencia tendría que seguir la llamada hasta el final.
-
-[Ver la comparativa](https://raulcs3.github.io/Mi-PockeTI/#resultados) · [Revisar las 150 frases y recalcular las cifras](evaluacion/rc15/README.md)
+[Ver los cuatro fallos y repetir el recuento](evaluacion/rc16/README.md) · [Comparativa anterior](evaluacion/rc15/README.md)
 
 ### 2. ¿Qué pasa si le doy más instrucciones a Qwen?
 
