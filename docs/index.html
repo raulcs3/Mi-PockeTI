@@ -1,10 +1,37 @@
 <!doctype html>
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mi PockeTI · Tres llamadas de soporte</title>
-<meta name="description" content="Prueba cómo guiar una llamada de soporte con tres situaciones de oficina simuladas. Un proyecto de Raúl Corral Sánchez.">
-<link rel="stylesheet" href="styles.css">
-<header><nav><b><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ffdb8d"/><path d="M16 10Q13 7 7 9V21Q13 20 16 23Q19 20 25 21V9Q19 7 16 10V23" fill="none" stroke="#10283b" stroke-width="2" stroke-linejoin="round"/></svg>Mi PockeTI</b><div><a lang="en" hreflang="en" href="en.html">English</a><a href="https://github.com/raulcs3/Mi-PockeTI">Ver proyecto ↗</a></div></nav></header>
-<main><small>Demo interactiva · Soporte de nivel 1</small><h1>¿Qué le preguntarías ahora?</h1><p>Elige una llamada y marca lo que te cuenta la persona o lo que compruebas en su equipo.</p>
-<div class="grid"><div id="cases" role="group" aria-label="Llamadas de ejemplo"></div><article><blockquote id="quote"></blockquote><div id="step" aria-live="polite"><small id="role"></small><h2 tabindex="-1" id="question"></h2><p id="tip"></p><div id="history"></div></div><div id="answers"></div><button class="sub" id="undo">← Volver un paso</button><button class="sub" id="reset">Reiniciar llamada</button></article></div></main>
-<footer><strong>Raúl Corral Sánchez</strong> · <a href="https://github.com/raulcs3">Perfil de GitHub</a> · <a href="pruebas.html">Comparar modelos</a><p>Tres recorridos abreviados con datos ficticios. La demo utiliza reglas locales, sin modelo conectado, y no guarda tus respuestas.</p></footer>
-<script src="es.js"></script><script src="demo.js?v=2"></script></html>
+<title>Mi PockeTI · Cinco llamadas de soporte</title>
+<meta name="description" content="Prueba cómo guiar una llamada de soporte con cinco situaciones de oficina simuladas. Un proyecto de Raúl Corral Sánchez.">
+<link rel="stylesheet" href="styles.css?v=15">
+<body class="demo"><header><nav><b><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ffdb8d"/><path d="M16 10Q13 7 7 9V21Q13 20 16 23Q19 20 25 21V9Q19 7 16 10V23" fill="none" stroke="#10283b" stroke-width="2" stroke-linejoin="round"/></svg>Mi PockeTI</b><div><a id="lang" lang="en" hreflang="en" href="en.html">English</a><a href="https://github.com/raulcs3/Mi-PockeTI">Ver proyecto ↗</a></div></nav></header>
+<main>
+<small>Soporte informático · RC15</small>
+<h1>¿Qué le preguntarías ahora?</h1>
+<p>Prueba con una llamada. Si cambias de caso y vuelves, seguirás donde lo dejaste.</p>
+<div class="links"><a href="#video">Ver vídeo · 0:28</a><a href="#resultados">Ver resultados</a><a href="pruebas.html">Comparar prompts</a></div>
+<div class="grid">
+<aside><div id="cases" role="group" aria-label="Llamadas"></div><p class="sidenote">Antes de cerrar, pregúntale si ya puede hacer lo que necesitaba.</p></aside>
+<article>
+<blockquote id="quote"></blockquote>
+<div id="step" aria-live="polite">
+<div class="kicker"><small id="role"></small><span id="count"></span></div>
+<h2 tabindex="-1" id="question"></h2><p id="tip"></p></div>
+<div id="answers"></div>
+<button class="sub" id="undo">← Volver un paso</button>
+<button class="sub" id="reset">Reiniciar llamada</button>
+<details id="trail"><summary id="trailLabel"></summary><ol id="history"></ol><button class="sub" id="copy"></button></details>
+</article></div>
+<section class="bench" id="resultados">
+<div><small>Evaluación de reglas</small><h2>150 llamadas, dos versiones</h2>
+<p>Probé las mismas frases inventadas antes y después de corregir las reglas. En 147 casos se abrió la guía que esperaba. En los otros tres tuve que elegir. Aquí mido si la app me orienta bien al empezar la llamada.</p>
+<a href="https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/rc15">Revisar las frases y el método ↗</a></div>
+<div class="metric"><strong>RC14 <span>117 / 150</span></strong><div class="track"><div style="width:78%"></div></div>
+<strong>RC15 <span>147 / 150</span></strong><div class="track"><div style="width:98%"></div></div>
+<small>Clasificación local en el navegador. La evaluación de Qwen se publica por separado.</small></div>
+</section>
+<section class="video" id="video"><small>Recorrido guiado</small><h2>Una llamada de principio a fin</h2>
+<video controls playsinline preload="none" poster="video-es.jpg" src="demo-es.mp4" aria-label="Simulación sin sonido con texto en español"></video>
+<p>Vídeo sin sonido. El usuario abre la carpeta pero no puede guardar. El técnico identifica una ruta demasiado larga, comprueba el destino con permiso y pide confirmación antes de cerrar.</p></section>
+</main>
+<footer><strong>Raúl Corral Sánchez</strong> · <a href="https://github.com/raulcs3">GitHub</a> · <a href="pruebas.html">Comparar modelos</a><p>Cinco recorridos abreviados con datos ficticios. Sin modelo conectado. Las respuestas se descartan al recargar la página.</p></footer>
+<script src="es.js?v=15"></script><script src="demo.js?v=15"></script></body></html>

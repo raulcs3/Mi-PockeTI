@@ -1,49 +1,73 @@
 # Mi PockeTI
 
-[English](README.en.md) · [Perfil de Raúl](https://github.com/raulcs3)
+[English](README.en.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android y Windows · RC15
 
-**Asistente de bolsillo para llamadas de soporte informático de primer nivel.** Android y Windows · Español e inglés · Proyecto personal de [Raúl Corral Sánchez](https://github.com/raulcs3).
+**Una guía para tener a mano mientras atiendes una llamada de soporte informático.**
 
-[**Probar tres llamadas en el navegador →**](https://raulcs3.github.io/Mi-PockeTI/)　·　[Comparar dos modelos y tres prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html)
+[![Diagnóstico, historial de incidencias y herramientas de Mi PockeTI](capturas/portada.png)](https://raulcs3.github.io/Mi-PockeTI/)
 
-> «Solo me pasa a mí. Me sale acceso denegado en la carpeta compartida. Ayer entraba.»
+[**Prueba una llamada**](https://raulcs3.github.io/Mi-PockeTI/) · [Ver vídeo de 28 s](https://raulcs3.github.io/Mi-PockeTI/#video) · [Comparar prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html)
 
-Esa frase ya responde a dos preguntas. Mi PockeTI recoge las pistas y ayuda al técnico a comprobar si falla el acceso directo o si hay que pedir una revisión de permisos. La persona que llama no tiene que saber qué es una ruta de red.
+## Por qué hice esta app
 
-## Así se usa
+Cuando alguien me llama porque no puede guardar un documento, lo último que necesita es que le pregunte si tiene permisos de escritura en una unidad de red. Me resulta mucho más útil preguntarle **«¿Qué mensaje te sale al guardar?»**.
 
-| Buscar un mensaje en Outlook | Detectar otra pantalla | Recuperar una solución |
+Quería tener en el móvil dos cosas bien separadas. Por un lado, qué le puedo preguntar a esa persona. Por otro, qué me toca comprobar a mí en Windows y hasta dónde puedo llegar como técnico de primer nivel.
+
+Hubo una prueba que me dejó claro que tenía que cambiar la app. En una llamada de ejemplo, la propia guía me proponía preguntarle al usuario si se llegaba al servidor. Esa comprobación me correspondía a mí.
+
+## Pruébala en un minuto
+
+En la [demo](https://raulcs3.github.io/Mi-PockeTI/) tienes cinco llamadas ficticias. Puedes cambiar de una a otra, corregir una respuesta y copiar el resumen. Si recargas la página, empiezas de cero.
+
+| Lo que te cuentan | En qué me fijaría |
+| --- | --- |
+| [«La carpeta abre, pero no me deja guardar».](https://raulcs3.github.io/Mi-PockeTI/#save) | Si solo se ha podido guardar una copia temporal, dejo el caso pendiente. |
+| [«Me da error al descomprimir el ZIP».](https://raulcs3.github.io/Mi-PockeTI/#zip) | Antes de probar nada, compruebo si esperaba ese archivo y conoce su origen. |
+| [«Ayer entraba y hoy me sale acceso denegado».](https://raulcs3.github.io/Mi-PockeTI/#folder) | Ya sé que antes funcionaba. Compruebo si falla el acceso directo. |
+| [«No encuentro un correo de ayer».](https://raulcs3.github.io/Mi-PockeTI/#mail) | Si aparece en la web, reviso dónde está buscando Outlook. |
+| [«No se ve el segundo monitor».](https://raulcs3.github.io/Mi-PockeTI/#screen) | Primero aclaro si queda alguna pantalla con imagen. |
+
+## Cuando se corta la llamada
+
+Si tengo que dejar algo a medias, quiero poder retomarlo sin hacerle repetir al usuario toda la historia. En la app puedo guardar lo que ya he comprobado, buscar cómo resolví algo parecido y preparar un resumen para el sistema de incidencias que use la empresa.
+
+| Lo que compruebo yo | Lo que queda pendiente | Cuánto espacio queda |
 | :---: | :---: | :---: |
-| <img src="capturas/rc10-correo.png" width="236" alt="Búsqueda en todo el buzón tras revisar los filtros"> | <img src="capturas/rc10-monitor.png" width="236" alt="Comprobación de una pantalla ausente en Windows"> | <img src="capturas/rc9-similar.png" width="236" alt="Un caso anterior se consulta sin interrumpir la llamada"> |
+| <img src="capturas/zip-es.png" width="226" alt="Comprobación de la ruta para extraer un ZIP"> | <img src="capturas/cases-es.png" width="226" alt="Listado de incidencias pendientes y resueltas"> | <img src="capturas/disk-es.png" width="226" alt="Ejemplo de espacio en disco con 12 GB disponibles de 500 GB"> |
 
-Capturas de la interfaz móvil en Chrome con datos simulados. La demo pública ofrece versiones abreviadas de tres recorridos sin introducir información personal.
+También dejé a mano [las herramientas de consulta](capturas/tools-es.png). Por ejemplo, si me dicen que quedan 12 GB libres, puedo calcular en un momento qué parte del disco ocupan. Las capturas son de la interfaz móvil en Chrome con datos de prueba.
 
-## Cómo funciona
+## Cómo funciona por dentro
 
-- **Durante la llamada.** Reglas locales identifican el síntoma y proponen una aclaración cuando hay varias interpretaciones. Se separa la pregunta al cliente de las comprobaciones del técnico.
-- **Al terminar.** El usuario confirma si pudo completar su tarea. Si la incidencia continúa, el técnico puede conservar el avance y preparar un resumen. Una solución anterior sirve de referencia y requiere comprobar el contexto.
-- **En Windows.** Un módulo opcional utiliza Ollama y Qwen para elegir una referencia. La salida tiene un esquema definido y se comprueba antes de mostrar la instrucción de la guía. Las llamadas guiadas funcionan sin el PC.
+- **En el móvil**, unas reglas locales interpretan la frase y buscan una guía entre 215. Cuando hay varias posibilidades, puedo elegir. Las respuestas deciden el siguiente paso. Esto funciona sin Internet y con el PC apagado.
+- **En Windows**, puedo usar Ollama y Qwen para elegir una comprobación entre varias opciones. La app valida la elección y muestra el texto de la guía. El modelo no ejecuta comandos en el equipo del cliente.
+- **Al cerrar**, le pregunto a la persona si ha podido hacer lo que necesitaba. Si hay que pedir permiso o pasar el caso a otro compañero, el resumen recoge lo que hemos probado.
 
-## Cuándo el asistente deja de ayudar
+## Dos pruebas que me ayudaron a mejorarla
 
-> «Un correo normal sale bien. Al añadir los planos me dice que supero el máximo permitido.»
+### 1. ¿Entiende lo que me están contando?
 
-En esta prueba, Qwen 3.5 9B eligió comprobar el tamaño de los adjuntos. Con una instrucción más larga, descartó la consulta. Al aclarar cuándo debía abstenerse, recuperó el paso correcto.
+«No hay Internet en ninguno de los ordenadores de la clínica» acabó en la guía del programa dental. La palabra *clínica* pesó más que el problema que estaban describiendo.
 
-Comparé **Qwen 3 4B Instruct y Qwen 3.5 9B** en 120 consultas ficticias. En los 100 casos iniciales, la mejor combinación fue 4B con el prompt de contexto (90/100). En los 20 nuevos, fue 9B con el breve (18/20). El cambio de resultado merece una prueba más amplia antes de elegir modelo.
+Probé las mismas 150 frases en dos versiones. La RC14 abrió directamente la guía prevista en **117**. Después de corregir los fallos, la RC15 acertó directamente en **147**. En las otras tres pidió elegir entre varias opciones. Son ejemplos que usé para ajustar las reglas. Sigue pendiente medir qué ocurre con llamadas reales.
 
-[**Explorar los 720 resultados →**](https://raulcs3.github.io/Mi-PockeTI/pruebas.html) · [Revisar el método, el código y los fallos](evaluacion/contrastes/README.md)
+[Ver la comparativa](https://raulcs3.github.io/Mi-PockeTI/#resultados) · [Revisar las 150 frases y recalcular las cifras](evaluacion/rc15/README.md)
 
-## Otras pruebas
+### 2. ¿Qué pasa si le doy más instrucciones a Qwen?
 
-De 100 variantes de frases reservadas para una primera prueba, **84** abrieron la guía prevista, **7** ofrecieron las opciones esperadas y **9** fallaron. Tras las correcciones, la batería de 500 frases dio 469 coincidencias directas y 31 aclaraciones. Son pruebas de clasificación con ejemplos ficticios. No miden cuántos problemas se resuelven en una empresa.
+> «Un correo normal sale bien. Al añadir los planos me dice que supero el máximo permitido».
 
-En una [primera comparación independiente de prompts](evaluacion/README.md), el modelo acertó 13 de 16 selecciones con la instrucción breve y 14 con la guiada. Un fallo común a ambas fue repetir una comprobación que el usuario ya había explicado. Publico los ejemplos, los dos prompts y los resultados para que se pueda examinar ese error.
+En el caso 5, Qwen 3.5 9B eligió mirar el tamaño del adjunto. Añadí más instrucciones y pasó a contestar que ninguna opción encajaba. Al cambiar el criterio para dar esa respuesta, volvió a acertar.
 
-## Mi aportación
+Comparé tres prompts y dos modelos en 120 casos ficticios. El resultado depende bastante de la prueba. En los primeros 100 casos destacó el modelo de 4B con el prompt de contexto (90/100). En los 20 nuevos, el de 9B con el breve (18/20).
 
-Definí el problema de soporte, el lenguaje de las preguntas y los requisitos de uso durante una llamada. Probé la aplicación en mi teléfono y utilicé los fallos observados para dirigir las siguientes iteraciones. El desarrollo, la preparación de pruebas y la documentación se realizaron con asistencia de Codex.
+[Explorar las 720 decisiones](https://raulcs3.github.io/Mi-PockeTI/pruebas.html) · [Ver los prompts y repetir la prueba](evaluacion/contrastes/README.md) · [Primer experimento con 16 casos](evaluacion/README.md)
+
+## Qué he hecho yo
+
+Definí los problemas que quería cubrir y cómo debía guiarme la app durante una llamada. La probé en mi móvil y fui cambiando lo que me resultaba incómodo o poco claro. Me apoyé en Codex para programar, preparar las pruebas y documentar los resultados.
 
 **Tecnologías** · JavaScript, Python, Android WebView, Playwright, Ollama y Qwen.
 
-Este repositorio contiene la demo, capturas y una evaluación reproducible. El código completo y la APK permanecen privados. Los procedimientos requieren revisión antes de su uso profesional.
+Es un proyecto personal, independiente de Nubentia. Aquí comparto la demo, las capturas y las pruebas. El código completo y la APK siguen siendo privados. Cada empresa tiene sus propios procedimientos y permisos.

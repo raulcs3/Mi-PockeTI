@@ -20,14 +20,19 @@ select{max-width:100%;padding:10px;font:inherit;background:white;color:#10283b;b
 blockquote{margin:12px 0 16px}ol{padding-left:25px}li{padding:4px}li b{color:#00685f}#outcomes{font-size:15px}
 #outcomes tr td:nth-child(2){width:auto}footer{margin-bottom:32px}article{padding:20px 24px}
 @media(max-width:620px){main{padding-top:22px}article{padding:12px}th,td,thead th{padding:9px 2px;font-size:12px}td:nth-child(2){width:22%}th:first-child{width:26%}table{table-layout:fixed}td,th{overflow-wrap:anywhere}#outcomes th:first-child{width:34%}.tabs button{font-size:14px;padding:8px}blockquote{font-size:17px}li{font-size:15px}}
+.instructions{border:1px solid #d6e0e9;background:white;border-radius:16px;padding:17px 20px;margin-top:18px}
+.instructions summary{font-weight:650;cursor:pointer;color:#00685f}
+.instructions p{font-size:15px;margin-top:10px}
+.instructions h3{margin:18px 0 0;font-size:16px}
+#ejemplo{scroll-margin:20px}
 </style>
 <header><nav><b>Mi PockeTI</b><div><a id="language" href="?lang=en">English</a><a id="demo" href="index.html">Demo ↗</a></div></nav></header>
 <main><small>Qwen 3 · 4B Instruct &nbsp; / &nbsp; Qwen 3.5 · 9B</small>
 <h1 id="heading"></h1><p id="intro"></p>
 <div class="tabs"><button id="first"></button><button id="fresh"></button></div>
 <article><p id="caption"></p><table id="scores"></table><p id="note"></p></article>
-<section><h2 id="explore"></h2><p id="hint"></p>
+<details class="instructions"><summary id="promptTitle"></summary><p id="promptHint"></p><div id="prompts" lang="es"></div></details><section id="ejemplo"><h2 id="explore"></h2><p id="hint"></p>
 <label for="case" id="label"></label> <select id="case"></select>
 <article aria-live="polite"><blockquote id="quote" lang="es"></blockquote><ol id="options" lang="es"></ol><p id="expected"></p><table id="outcomes"></table></article></section>
 </main><footer><a id="method"></a> · <a href="https://github.com/raulcs3">Raúl Corral Sánchez</a></footer>
-<script src="datos.js"></script><script src="pruebas.js"></script></html>
+<script src="datos.js"></script><script src="pruebas.js?v=15"></script></html>

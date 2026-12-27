@@ -1,49 +1,73 @@
 # Mi PockeTI
 
-[Español](README.md) · [Raúl’s profile](https://github.com/raulcs3/raulcs3/blob/main/README.en.md)
+[Español](README.md) · [Raúl Corral Sánchez](https://github.com/raulcs3) · Android and Windows · RC15
 
-**A pocket guide for Tier 1 IT support calls.** Android and Windows · Spanish and English · An independent personal project by Raúl Corral Sánchez.
+**A pocket guide for handling IT support calls.**
 
-[**Try three calls in your browser →**](https://raulcs3.github.io/Mi-PockeTI/en.html)　·　[Compare two models and three prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en)
+[![Mi PockeTI on mobile, showing guided checks, case history and tools](capturas/portada-en.png)](https://raulcs3.github.io/Mi-PockeTI/en.html)
 
-> “It’s only happening to me. I get ‘Access denied’ on the shared folder. It worked yesterday.”
+[**Try a call**](https://raulcs3.github.io/Mi-PockeTI/en.html) · [Watch the 28-second walkthrough](https://raulcs3.github.io/Mi-PockeTI/en.html#video) · [Compare prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en)
 
-The caller has already told us who is affected and when it last worked. Mi PockeTI helps the technician check whether the shortcut is broken or an access review is needed. The caller never needs to know what a network path is.
+## Why I built it
 
-## A look inside
+When someone calls because a document won’t save, asking whether they have write permissions on a network drive probably won’t help. I’d start with **“What message do you see when you try to save?”**
 
-| Find an email in Outlook | Detect a second screen | Revisit a past solution |
+I wanted a guide on my phone that kept two things separate. What can I ask the caller in plain language? What should I check myself in Windows, and where does my responsibility as a Tier 1 technician end?
+
+An early version actually told me to ask a caller whether the server was reachable. That was my job. It helped me see where the guide needed to change.
+
+## Try it in a minute
+
+The [demo](https://raulcs3.github.io/Mi-PockeTI/en.html) has five fictional calls. Switch between them, undo a choice or copy a summary. Reloading clears your answers.
+
+| What the caller says | What I’d check |
+| --- | --- |
+| [“The folder opens, but I can’t save.”](https://raulcs3.github.io/Mi-PockeTI/en.html#save) | If the caller only has a temporary copy, I keep the case open. |
+| [“I get an error when I unzip the file.”](https://raulcs3.github.io/Mi-PockeTI/en.html#zip) | Before trying anything, I find out whether they expected the file and can verify its source. |
+| [“It worked yesterday. Now I get access denied.”](https://raulcs3.github.io/Mi-PockeTI/en.html#folder) | We already know it worked before. I’d check the shortcut. |
+| [“I can’t find an email from yesterday.”](https://raulcs3.github.io/Mi-PockeTI/en.html#mail) | If it shows up in webmail, I’d check where Outlook is searching. |
+| [“My second monitor is blank.”](https://raulcs3.github.io/Mi-PockeTI/en.html#screen) | I first ask whether they can see anything on either display. |
+
+## Picking up where I left off
+
+I don’t want callers to repeat their whole story if we get cut off. The app lets me save my progress, look up a previous fix and prepare a summary for the company’s ticketing system.
+
+| A check for me | Open and resolved cases | Disk space |
 | :---: | :---: | :---: |
-| <img src="capturas/rc10-correo.png" width="236" alt="Check the whole mailbox after reviewing filters"> | <img src="capturas/rc10-monitor.png" width="236" alt="Check a missing display in Windows"> | <img src="capturas/rc9-similar.png" width="236" alt="Review a similar case during a call"> |
+| <img src="capturas/zip-en.png" width="226" alt="Checking where a ZIP file is being extracted"> | <img src="capturas/cases-en.png" width="226" alt="Open and resolved support cases"> | <img src="capturas/disk-en.png" width="226" alt="12 GB free on a 500 GB drive"> |
 
-Mobile layouts captured in Chrome in Spanish using simulated data. The public demo includes three short, rule-based scenarios in both languages and accepts no personal information.
+The [tools](capturas/tools-en.png) also help me put numbers in context. If someone says they have 12 GB left, I can see what fraction of their drive that represents. These are screenshots of the mobile interface in Chrome with test data.
 
 ## How it works
 
-- **During a call** local rules identify the symptom and suggest a clarification when needed. The interface separates questions for callers from checks for technicians.
-- **After the call** the user confirms whether they can finish their task. Technicians can save progress, prepare a summary and review a previous solution if the circumstances match.
-- **On Windows** an optional module uses Ollama and Qwen to pick a reference. The app validates structured output before showing the selected guide. Guided calls work offline without a PC.
+- **On the phone**, local rules match a description against 215 guides. When several could fit, I can choose. Each answer determines the next step. This works offline with my PC switched off.
+- **On Windows**, I can use Ollama and Qwen to pick a check from a list. The app validates the choice and displays the guide’s wording. The model cannot execute commands on a caller’s PC.
+- **Before closing**, I ask if the caller can complete the original task. If we need permission or a handoff, the summary records what we’ve already tried.
 
-## When the assistant stops helping
+## Two tests that changed the project
 
-> “Regular emails go through. When I attach the plans, it says I’ve exceeded the limit.”
+### 1. Did the right guide open?
 
-Qwen 3.5 9B picked the attachment size check. A longer prompt caused it to abstain on this case. Clarifying when it should abstain brought back the expected check.
+“None of the computers at the clinic have internet access” used to open the dental software guide. The word *clinic* carried too much weight.
 
-I compared **Qwen 3 4B Instruct and Qwen 3.5 9B** on 120 fictional Spanish queries. On the first 100, 4B with the context prompt scored highest (90/100). On 20 additional examples, 9B with the short prompt came first (18/20). This warrants more testing before choosing a model.
+I ran the same 150 Spanish descriptions through two versions. RC14 opened the expected guide directly in **117** cases. After fixing mistakes, RC15 got **147** direct matches and offered a choice in the other three. I used these examples to tune the rules. Real-world resolution rates are still unknown.
 
-[**Explore all 720 decisions →**](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) · [Read the method, code and error analysis](evaluacion/contrastes/README.en.md)
+[Compare versions](https://raulcs3.github.io/Mi-PockeTI/en.html#resultados) · [Check the 150 cases and recalculate the totals](evaluacion/rc15/README.en.md)
 
-## Other tests
+### 2. What happens when I give Qwen more instructions?
 
-On 100 held-out fictional phrasings, 84 opened the intended guide, 7 offered the expected choices and 9 failed. After fixes, a regression suite of 500 phrasings returned 469 direct matches and 31 clarifications. These test routing. They cannot establish real-world resolution rates.
+> “Regular emails go through. When I attach the drawings, it says I’m over the limit.”
 
-An [earlier prompt comparison in Spanish](evaluacion/README.md) scored 13/16 on a short prompt and 14/16 on a guided prompt. Both repeated a check the caller had already answered.
+In case 5, Qwen 3.5 9B picked the attachment size check. After I added instructions, it picked “none of the above”. Revising the conditions for that answer brought the correct check back.
 
-## My contribution
+I compared three prompts and two models on 120 fictional Spanish queries. The 4B model with the context prompt led on the first 100 cases (90/100). The 9B model with the short prompt led on the next 20 (18/20).
 
-I defined the support problem, caller-friendly wording and requirements for use during calls. I tested the app on my phone and used the issues I found to guide further iterations. Development, testing and documentation were assisted by Codex.
+[Explore 720 decisions](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) · [Read the prompts and repeat the experiment](evaluacion/contrastes/README.en.md) · [Earlier 16-case experiment](evaluacion/README.md)
 
-**Tools** · JavaScript, Python, Android WebView, Playwright, Ollama and Qwen.
+## My part
 
-This repository contains the demo, screenshots and reproducible experiments. The full source and APK remain private. Support procedures require review before professional use.
+I defined the support problems and how I wanted the app to guide a call. I tested it on my phone and used the awkward parts to direct the next iterations. I used Codex to help write the software, prepare tests and document the results.
+
+**Built with** JavaScript, Python, Android WebView, Playwright, Ollama and Qwen.
+
+This is a personal project, independent of Nubentia. I’m sharing the demo, screenshots and evaluations. The full source and APK remain private. Local procedures and permissions vary.
