@@ -2,16 +2,24 @@
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mi PockeTI · Cinco llamadas de soporte</title>
 <meta name="description" content="Prueba cómo guiar una llamada de soporte con cinco situaciones de oficina simuladas. Un proyecto de Raúl Corral Sánchez.">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 <body class="demo"><header><nav><b><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ffdb8d"/><path d="M16 10Q13 7 7 9V21Q13 20 16 23Q19 20 25 21V9Q19 7 16 10V23" fill="none" stroke="#10283b" stroke-width="2" stroke-linejoin="round"/></svg>Mi PockeTI</b><div><a id="lang" lang="en" hreflang="en" href="en.html">English</a><a href="https://github.com/raulcs3/Mi-PockeTI">Ver proyecto ↗</a></div></nav></header>
 <main>
 <small>Soporte informático · RC15</small>
 <h1>¿Qué le preguntarías ahora?</h1>
-<p>Prueba con una llamada. Si cambias de caso y vuelves, seguirás donde lo dejaste.</p>
+<p>Escribe una incidencia inventada o elige uno de los cinco ejemplos.</p>
+<form id="queryForm" autocomplete="off">
+<label for="query">Lo que te cuenta la persona que llama</label>
+<div class="entry"><input type="text" maxlength="240" id="query" spellcheck="false" aria-describedby="hint" placeholder="Falta un correo">
+<button type="submit">Guiarme</button></div>
+<div class="footnote"><span id="hint">Sin datos personales. La demo usa reglas sencillas en tu navegador y cubre solo estos cinco temas.</span>
+<button class="sub" type="button" id="clear">Borrar</button></div>
+<div id="feedback" role="status"></div>
+</form>
 <div class="links"><a href="#video">Ver vídeo · 0:28</a><a href="#resultados">Ver resultados</a><a href="pruebas.html">Comparar prompts</a></div>
 <div class="grid">
-<aside><div id="cases" role="group" aria-label="Llamadas"></div><p class="sidenote">Antes de cerrar, pregúntale si ya puede hacer lo que necesitaba.</p></aside>
-<article>
+<aside><div id="cases" role="group" aria-label="Llamadas"></div><button hidden id="resume">Retomar mi frase</button><p class="sidenote">Antes de cerrar, pregúntale si ya puede hacer lo que necesitaba.</p></aside>
+<article id="guide">
 <blockquote id="quote"></blockquote>
 <div id="step" aria-live="polite">
 <div class="kicker"><small id="role"></small><span id="count"></span></div>
@@ -22,16 +30,22 @@
 <details id="trail"><summary id="trailLabel"></summary><ol id="history"></ol><button class="sub" id="copy"></button></details>
 </article></div>
 <section class="bench" id="resultados">
-<div><small>Evaluación de reglas</small><h2>150 llamadas, dos versiones</h2>
+<div><small>Evaluación de reglas</small><h2>¿Acierta con frases nuevas?</h2>
 <p>Probé las mismas frases inventadas antes y después de corregir las reglas. En 147 casos se abrió la guía que esperaba. En los otros tres tuve que elegir. Aquí mido si la app me orienta bien al empezar la llamada.</p>
 <a href="https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/rc15">Revisar las frases y el método ↗</a></div>
 <div class="metric"><strong>RC14 <span>117 / 150</span></strong><div class="track"><div style="width:78%"></div></div>
 <strong>RC15 <span>147 / 150</span></strong><div class="track"><div style="width:98%"></div></div>
 <small>Clasificación local en el navegador. La evaluación de Qwen se publica por separado.</small></div>
 </section>
+<section class="holdout">
+<div><small>50 frases nuevas · App RC15</small><h2>39 abrieron la guía prevista</h2>
+<p>Dejé por escrito qué guía esperaba antes de probarlas. En diez casos se abrió otra y en uno no apareció ninguna. En una llamada, la persona podía navegar por todas las webs salvo la de un proveedor. La app no supo qué guía abrir.</p>
+<a href="https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/reserva">Ver las 50 frases y los 11 fallos ↗</a></div>
+<p>Estos dos ensayos miden la primera guía que abre la app completa con ejemplos inventados. La demo de arriba tiene sus propias reglas.</p>
+</section>
 <section class="video" id="video"><small>Recorrido guiado</small><h2>Una llamada de principio a fin</h2>
 <video controls playsinline preload="none" poster="video-es.jpg" src="demo-es.mp4" aria-label="Simulación sin sonido con texto en español"></video>
 <p>Vídeo sin sonido. El usuario abre la carpeta pero no puede guardar. El técnico identifica una ruta demasiado larga, comprueba el destino con permiso y pide confirmación antes de cerrar.</p></section>
 </main>
 <footer><strong>Raúl Corral Sánchez</strong> · <a href="https://github.com/raulcs3">GitHub</a> · <a href="pruebas.html">Comparar modelos</a><p>Cinco recorridos abreviados con datos ficticios. Sin modelo conectado. Las respuestas se descartan al recargar la página.</p></footer>
-<script src="es.js?v=15"></script><script src="demo.js?v=15"></script></body></html>
+<script src="es.js?v=16"></script><script src="demo.js?v=16"></script><script src="reglas.js?v=16"></script><script src="consulta.js?v=16"></script></body></html>

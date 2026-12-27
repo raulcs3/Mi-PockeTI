@@ -1,10 +1,10 @@
 'use strict'
 const cases = [
- ['Saving', 'The network folder opens, but I can’t save changes to my document.', 'save'],
- ['ZIP file', 'Windows gives me an error when I unzip the file I received.', 'zip'],
- ['Folder', 'It’s only happening to me. I get “Access denied” on the shared folder. It worked yesterday.', 'folder'],
- ['Email', 'I can’t find a particular email from yesterday.', 'mail'],
- ['Monitor', 'My second monitor is blank.', 'screen']
+ ['Can’t save', 'I can open the quote in the shared folder, but I get a warning when I try to save my changes.', 'save'],
+ ['ZIP error', 'A supplier sent the price list in a ZIP file. I get an error when I click Extract All.', 'zip'],
+ ['Folder access', 'I could open the billing folder yesterday. Today I get “Access denied” but my colleague still has access.', 'folder'],
+ ['Missing email', 'I read a customer’s order yesterday and now I can’t find that email in Outlook.', 'mail'],
+ ['Second monitor', 'I plugged my laptop back in at my desk and the second screen stays blank.', 'screen']
 ]
 const ask='Ask the caller', check='Technician · Check with permission'
 const steps={

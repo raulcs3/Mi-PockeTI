@@ -2,16 +2,24 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mi PockeTI · Five support calls</title>
 <meta name="description" content="Practise five simulated office support calls. A personal project by Raúl Corral Sánchez.">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 <body class="demo"><header><nav><b><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ffdb8d"/><path d="M16 10Q13 7 7 9V21Q13 20 16 23Q19 20 25 21V9Q19 7 16 10V23" fill="none" stroke="#10283b" stroke-width="2" stroke-linejoin="round"/></svg>Mi PockeTI</b><div><a id="lang" lang="es" hreflang="es" href="index.html">Español</a><a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/README.en.md">Project ↗</a></div></nav></header>
 <main>
 <small>IT support · RC15</small>
 <h1>What would you ask next?</h1>
-<p>Pick one of five calls. Switch between cases and resume them while this page stays open.</p>
+<p>Describe a fictional issue or choose one of five examples.</p>
+<form id="queryForm" autocomplete="off">
+<label for="query">What the caller says</label>
+<div class="entry"><input type="text" maxlength="240" id="query" spellcheck="false" aria-describedby="hint" placeholder="Missing email">
+<button type="submit">Start</button></div>
+<div class="footnote"><span id="hint">Leave out personal details. Local browser rules cover only these five topics.</span>
+<button class="sub" type="button" id="clear">Clear</button></div>
+<div id="feedback" role="status"></div>
+</form>
 <div class="links"><a href="#video">Watch video · 0:28</a><a href="#resultados">Routing results</a><a href="pruebas.html?lang=en">Compare prompts</a></div>
 <div class="grid">
-<aside><div id="cases" role="group" aria-label="Calls"></div><p class="sidenote">Local rule-based simulation. Only the caller can confirm the original task works again.</p></aside>
-<article>
+<aside><div id="cases" role="group" aria-label="Calls"></div><button hidden id="resume">Resume my example</button><p class="sidenote">Local rule-based simulation. Only the caller can confirm the original task works again.</p></aside>
+<article id="guide">
 <blockquote id="quote"></blockquote>
 <div id="step" aria-live="polite">
 <div class="kicker"><small id="role"></small><span id="count"></span></div>
@@ -22,16 +30,22 @@
 <details id="trail"><summary id="trailLabel"></summary><ol id="history"></ol><button class="sub" id="copy"></button></details>
 </article></div>
 <section class="bench" id="resultados">
-<div><small>Rule evaluation</small><h2>150 calls, two versions</h2>
+<div><small>Rule evaluation</small><h2>What about new calls?</h2>
 <p>Did the expected guide open directly? In three cases RC15 offered several options, including the correct one. The fictional calls were reused to fix errors. This test does not measure issue resolution.</p>
 <a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/rc15/README.en.md">Inspect the calls and method ↗</a></div>
 <div class="metric"><strong>RC14 <span>117 / 150</span></strong><div class="track"><div style="width:78%"></div></div>
 <strong>RC15 <span>147 / 150</span></strong><div class="track"><div style="width:98%"></div></div>
 <small>Local routing in the browser. The Qwen evaluation is reported separately.</small></div>
 </section>
+<section class="holdout">
+<div><small>50 unseen calls · RC15 app</small><h2>39 opened the expected guide</h2>
+<p>I wrote down the expected guide before testing. Ten opened a different guide and one found none. One caller could access every website except a supplier’s portal. The app found no guide.</p>
+<a href="https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/reserva/README.en.md">Read all 50 cases and 11 misses ↗</a></div>
+<p>Both tests measure initial guide selection in the full app on fictional examples. The demo above uses separate rules.</p>
+</section>
 <section class="video" id="video"><small>Walkthrough</small><h2>A call from start to finish</h2>
 <video controls playsinline preload="none" poster="video-en.jpg" src="demo-en.mp4" aria-label="Silent walkthrough with English text"></video>
 <p>Silent video. The caller can open a folder but cannot save. The technician identifies a long path, checks the destination with permission and asks for confirmation before closing.</p></section>
 </main>
 <footer><strong>Raúl Corral Sánchez</strong> · <a href="https://github.com/raulcs3">GitHub</a> · <a href="pruebas.html?lang=en">Compare models</a><p>Five shortened cases with fictional data. No connected model. Answers are discarded when the page reloads.</p></footer>
-<script src="en.js?v=15"></script><script src="demo.js?v=15"></script></body></html>
+<script src="en.js?v=16"></script><script src="demo.js?v=16"></script><script src="reglas.js?v=16"></script><script src="consulta.js?v=16"></script></body></html>

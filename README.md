@@ -6,7 +6,7 @@
 
 [![Diagnóstico, historial de incidencias y herramientas de Mi PockeTI](capturas/portada.png)](https://raulcs3.github.io/Mi-PockeTI/)
 
-[**Prueba una llamada**](https://raulcs3.github.io/Mi-PockeTI/) · [Ver vídeo de 28 s](https://raulcs3.github.io/Mi-PockeTI/#video) · [Comparar prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html)
+[**Escribe tu propio ejemplo**](https://raulcs3.github.io/Mi-PockeTI/) · [Ver vídeo de 28 s](https://raulcs3.github.io/Mi-PockeTI/#video) · [Comparar prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html)
 
 ## Por qué hice esta app
 
@@ -18,7 +18,9 @@ Hubo una prueba que me dejó claro que tenía que cambiar la app. En una llamada
 
 ## Pruébala en un minuto
 
-En la [demo](https://raulcs3.github.io/Mi-PockeTI/) tienes cinco llamadas ficticias. Puedes cambiar de una a otra, corregir una respuesta y copiar el resumen. Si recargas la página, empiezas de cero.
+Abre la [demo](https://raulcs3.github.io/Mi-PockeTI/) y prueba a escribir «No puedo guardar el presupuesto». Luego añade «me sale acceso denegado». Verás que cambia el primer paso. Si ya me has dicho qué aviso te sale, ¿para qué te lo voy a volver a preguntar?
+
+Puedes escribir tu propia frase o elegir uno de estos cinco ejemplos. Las [reglas de la demo](docs/reglas.js) funcionan en el navegador, sin conectar con Qwen. También dejé [20 pruebas](evaluacion/demo.test.cjs) para comprobar qué guía abre cada frase. Usa datos inventados. Al recargar se borra la sesión.
 
 | Lo que te cuentan | En qué me fijaría |
 | --- | --- |
@@ -40,6 +42,8 @@ También dejé a mano [las herramientas de consulta](capturas/tools-es.png). Por
 
 ## Cómo funciona por dentro
 
+![El móvil busca la guía y guarda el progreso sin conexión. En Windows, Qwen puede sugerir un paso que la app valida. El técnico decide.](capturas/arquitectura.svg)
+
 - **En el móvil**, unas reglas locales interpretan la frase y buscan una guía entre 215. Cuando hay varias posibilidades, puedo elegir. Las respuestas deciden el siguiente paso. Esto funciona sin Internet y con el PC apagado.
 - **En Windows**, puedo usar Ollama y Qwen para elegir una comprobación entre varias opciones. La app valida la elección y muestra el texto de la guía. El modelo no ejecuta comandos en el equipo del cliente.
 - **Al cerrar**, le pregunto a la persona si ha podido hacer lo que necesitaba. Si hay que pedir permiso o pasar el caso a otro compañero, el resumen recoge lo que hemos probado.
@@ -50,7 +54,11 @@ También dejé a mano [las herramientas de consulta](capturas/tools-es.png). Por
 
 «No hay Internet en ninguno de los ordenadores de la clínica» acabó en la guía del programa dental. La palabra *clínica* pesó más que el problema que estaban describiendo.
 
-Probé las mismas 150 frases en dos versiones. La RC14 abrió directamente la guía prevista en **117**. Después de corregir los fallos, la RC15 acertó directamente en **147**. En las otras tres pidió elegir entre varias opciones. Son ejemplos que usé para ajustar las reglas. Sigue pendiente medir qué ocurre con llamadas reales.
+Probé las mismas 150 frases en dos versiones. La RC14 abrió directamente la guía prevista en **117**. Después de corregir los fallos, la RC15 acertó directamente en **147**. En las otras tres pidió elegir entre varias opciones. Esas frases ya las había usado para ajustar las reglas.
+
+**¿Y con frases que no había usado para corregir la app?** Preparé [50 casos nuevos](evaluacion/reserva/README.md) y dejé apuntado qué guía esperaba antes de probarlos. Acertó a la primera en **39**. En diez eligió otra guía y en uno no propuso ninguna. Por ejemplo, a una persona que ya había escaneado un documento le interesaba saber dónde se había guardado. La app la llevó a comprobar el escáner.
+
+Ambas pruebas miden si la app me orienta al empezar. Para saber si resolví la incidencia tendría que seguir la llamada hasta el final.
 
 [Ver la comparativa](https://raulcs3.github.io/Mi-PockeTI/#resultados) · [Revisar las 150 frases y recalcular las cifras](evaluacion/rc15/README.md)
 
@@ -58,7 +66,7 @@ Probé las mismas 150 frases en dos versiones. La RC14 abrió directamente la gu
 
 > «Un correo normal sale bien. Al añadir los planos me dice que supero el máximo permitido».
 
-En el caso 5, Qwen 3.5 9B eligió mirar el tamaño del adjunto. Añadí más instrucciones y pasó a contestar que ninguna opción encajaba. Al cambiar el criterio para dar esa respuesta, volvió a acertar.
+En el [comparador](https://raulcs3.github.io/Mi-PockeTI/pruebas.html) deja seleccionado **9B** y cambia de **Breve** a **Contexto**. Qwen pasó de comprobar el tamaño del adjunto a descartar todas las opciones. Con **Criterio** volvió a acertar. Guardé las respuestas para poder compararlas sin instalar los modelos.
 
 Comparé tres prompts y dos modelos en 120 casos ficticios. El resultado depende bastante de la prueba. En los primeros 100 casos destacó el modelo de 4B con el prompt de contexto (90/100). En los 20 nuevos, el de 9B con el breve (18/20).
 

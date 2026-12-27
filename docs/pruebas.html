@@ -2,7 +2,7 @@
 <html lang="es">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi PockeTI · Qwen 4B / 9B</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=16">
 <style>
 main{padding-top:32px}h1{font-size:clamp(28px,4vw,42px)}h2{font-size:20px}
 section{margin:28px 0}.tabs{display:flex;gap:8px;margin:18px 0}.tabs button{padding:9px 16px;font-size:15px}
@@ -25,14 +25,46 @@ blockquote{margin:12px 0 16px}ol{padding-left:25px}li{padding:4px}li b{color:#00
 .instructions p{font-size:15px;margin-top:10px}
 .instructions h3{margin:18px 0 0;font-size:16px}
 #ejemplo{scroll-margin:20px}
+#replay{background:white;border:1px solid #d6e0e9;border-radius:20px;padding:20px 24px;margin:20px 0 32px}
+.selector,.switches,.switches div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.selector{gap:14px;font-weight:650}
+.selector select{margin:0;font-size:15px}
+.switches{justify-content:space-between;margin:16px 0}
+.switches button{padding:9px 16px;font-size:15px;min-height:44px}
+#replay blockquote{margin:16px 0}
+.decision{padding:16px 20px;background:#e6f8f2;border-radius:12px}
+.decision[data-hit=false]{background:#fff3dc}
+#actual{color:#10283b;font-size:19px;font-weight:640;margin:6px 0}
+#interpretation,#instruction{font-size:15px}
+#replay summary{font-weight:620;cursor:pointer;color:#00685f;margin:14px 0 0}
+#instruction{margin-top:8px}
+@media(max-width:600px){
+ #replay{padding:12px 14px}
+ .selector{gap:4px}
+ .selector select{width:100%}
+ .switches div{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:100%;gap:4px}
+ .switches button{padding:6px 2px;text-align:center;font-size:13px}
+ .decision{padding:12px}
+ #actual{font-size:17px}
+}
 </style>
 <header><nav><b>Mi PockeTI</b><div><a id="language" href="?lang=en">English</a><a id="demo" href="index.html">Demo ↗</a></div></nav></header>
 <main><small>Qwen 3 · 4B Instruct &nbsp; / &nbsp; Qwen 3.5 · 9B</small>
 <h1 id="heading"></h1><p id="intro"></p>
+<section id="replay">
+<div class="selector"><label for="pick" id="sampleLabel"></label><select id="pick"></select></div>
+<blockquote lang="es" id="sample"></blockquote>
+<div class="switches"><div id="models" role="group" aria-label="Qwen"><button>4B</button><button>9B</button></div><div id="variants" role="group" aria-label="Prompt"><button></button><button></button><button></button></div></div>
+<div class="decision" aria-live="polite" aria-atomic="true">
+<strong id="decision"></strong><p id="actual" lang="es"></p><p id="interpretation"></p>
+</div>
+<details><summary id="instructionLabel"></summary><p id="instruction" lang="es"></p></details>
+</section>
+<h2 id="aggregate"></h2>
 <div class="tabs"><button id="first"></button><button id="fresh"></button></div>
 <article><p id="caption"></p><table id="scores"></table><p id="note"></p></article>
 <details class="instructions"><summary id="promptTitle"></summary><p id="promptHint"></p><div id="prompts" lang="es"></div></details><section id="ejemplo"><h2 id="explore"></h2><p id="hint"></p>
 <label for="case" id="label"></label> <select id="case"></select>
 <article aria-live="polite"><blockquote id="quote" lang="es"></blockquote><ol id="options" lang="es"></ol><p id="expected"></p><table id="outcomes"></table></article></section>
 </main><footer><a id="method"></a> · <a href="https://github.com/raulcs3">Raúl Corral Sánchez</a></footer>
-<script src="datos.js"></script><script src="pruebas.js?v=15"></script></html>
+<script src="datos.js"></script><script src="pruebas.js?v=16"></script></html>

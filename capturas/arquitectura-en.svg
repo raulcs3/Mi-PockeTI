@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="578" viewBox="0 0 800 578" role="img" aria-labelledby="title">
+<title id="title">How Mi PockeTI works</title>
+<style>text{font-family:Arial,sans-serif;fill:#eff7ff;font-size:20px}.title{font-size:25px;font-weight:bold}.tag{font-size:16px;letter-spacing:1.6px;font-weight:bold;fill:#86e5d7}.note{fill:#c5d8e6;font-size:18px}.gold{fill:#ffdb8d}</style>
+<rect width="800" height="578" rx="22" fill="#10283b"/>
+<g text-anchor="middle">
+<text class="tag gold" x="400" y="39">THE CALLER</text>
+<text class="title" x="400" y="77">“I can open the quote, but I can’t save it.”</text>
+<path d="M400 97v15H210v26m190-26h190v26M204 132l6 6 6-6m368 0 6 6 6-6" fill="none" stroke="#84ded1" stroke-width="2.5"/>
+<rect x="32" y="152" width="356" height="304" rx="16" stroke="#38617a" fill="#17374d"/>
+<text class="tag" x="210" y="185">ANDROID · OFFLINE</text><text class="title" x="210" y="219">Guides on the phone</text>
+<text x="210" y="262">Local rules find a guide</text><text class="note" x="210" y="287">You choose if several fit</text><path d="M205 301l5 5 5-5" fill="none" stroke="#84ded1" stroke-width="2"/>
+<text x="210" y="335">Questions and checks</text><text class="note" x="210" y="360">Each answer sets the next step</text><path d="M205 374l5 5 5-5" fill="none" stroke="#84ded1" stroke-width="2"/>
+<text x="210" y="408">History on the device</text><text class="note" x="210" y="433">Resume the call later</text><rect x="412" y="152" width="356" height="304" rx="16" stroke="#38617a" fill="#17374d"/>
+<text class="tag" x="590" y="185">WINDOWS · OPTIONAL AI</text><text class="title" x="590" y="219">Ask on the PC</text>
+<text x="590" y="262">Local rules and catalogue</text><text class="note" x="590" y="287">Identify possible checks</text><path d="M585 301l5 5 5-5" fill="none" stroke="#84ded1" stroke-width="2"/>
+<text x="590" y="335">Ollama + Qwen</text><text class="note" x="590" y="360">Can suggest a check</text><path d="M585 374l5 5 5-5" fill="none" stroke="#84ded1" stroke-width="2"/>
+<text x="590" y="408">Choice validation</text><text class="note" x="590" y="433">The app displays the guide step</text>
+<text class="title gold" x="400" y="506">The technician makes the call</text>
+<text class="note" x="400" y="543">The phone works with the PC off. AI runs separately on Windows.</text>
+</g></svg>

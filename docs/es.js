@@ -1,10 +1,10 @@
 'use strict'
 const cases = [
- ['Guardar', 'La carpeta de red abre, pero no me deja guardar cambios en el documento.', 'save'],
- ['Archivo ZIP', 'Windows me da un error al descomprimir el ZIP que me han enviado.', 'zip'],
- ['Carpeta', 'Solo me pasa a mí. Me sale acceso denegado en la carpeta compartida. Ayer entraba.', 'folder'],
- ['Correo', 'No encuentro un correo concreto de ayer.', 'mail'],
- ['Monitor', 'No se ve el segundo monitor.', 'screen']
+ ['No puedo guardar', 'Abro el presupuesto en la carpeta compartida, pero al guardar los cambios me sale un aviso.', 'save'],
+ ['Error con un ZIP', 'El proveedor me ha enviado las tarifas en un ZIP. Al darle a «Extraer todo» me sale un error.', 'zip'],
+ ['Acceso a carpeta', 'Ayer entraba en la carpeta de facturación. Hoy me sale «Acceso denegado» y a mi compañera sí le abre.', 'folder'],
+ ['Falta un correo', 'Ayer leí un correo con el pedido de un cliente y hoy no lo encuentro en Outlook.', 'mail'],
+ ['Segunda pantalla', 'He vuelto a conectar el portátil en mi mesa y el segundo monitor se queda sin imagen.', 'screen']
 ]
 const ask='Pregunta al cliente', check='Para ti · Comprobación con permiso'
 const steps={

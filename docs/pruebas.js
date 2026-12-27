@@ -15,8 +15,8 @@ set('language',t('English','Español'))
 byId('demo').href = t('index.html','en.html')
 byId('method').href = 'https://github.com/raulcs3/Mi-PockeTI/' + t('tree/main/evaluacion/contrastes','blob/main/evaluacion/contrastes/README.en.md')
 set('method',t('Método, prompts y datos','Method, prompts and data'))
-set('heading',t('¿Qué comprobarías a continuación?', 'What would you check next?'))
-set('intro',t('Le pasé las mismas consultas a dos modelos de Qwen. Tenían que elegir entre tres opciones o marcar 0 si ninguna encajaba. Puedes ver qué contestó cada uno.', 'Two local models received the same fictional calls in Spanish. They could choose one of three checks or abstain. Explore each recorded decision below.'))
+set('heading',t('La misma llamada, tres prompts','One call, three prompts'))
+set('intro',t('Cambia el prompt o el modelo para ver qué eligió Qwen. Empieza por el correo con los planos y prueba Contexto. Son respuestas que guardé al hacer la prueba en mi PC.', 'Switch prompts or models to replay recorded answers from my PC. Start with the attachment example and try Context. The original calls and model choices are in Spanish.'))
 set('first',t('100 casos iniciales','100 initial cases'))
 set('fresh',t('20 casos nuevos','20 new cases'))
 set('explore',t('Revisa una llamada','Inspect a call'))
@@ -87,3 +87,45 @@ promptTexts.forEach((value,i)=>{
   heading.lang=document.documentElement.lang
   cell(byId('prompts'),'p',value)
 })
+
+set('aggregate',t('¿Y en el resto de las llamadas?', 'What about the other calls?'))
+set('sampleLabel',t('Prueba con otro caso','Pick a case'))
+set('instructionLabel',t('Leer el prompt seleccionado','Read the selected prompt'))
+const examples=[
+ [4,t('Planos adjuntos','Large attachment')],
+ [0,t('Outlook sin actualizar','Outlook out of sync')],
+ [1,t('Correo oculto por un filtro','Filtered email')],
+ [3,t('Una devolución por correo postal','A postal return')]
+]
+const picker=byId('pick')
+for(const [id,title] of examples)picker.add(new Option(title,id))
+const modelButtons=byId('models').children, variants=byId('variants').children
+let model=1,variant=0
+function replay(){
+  const data=report[0], i=Number(picker.value), c=data.cases[i]
+  const choice=data.runs[model*3+variant].choices[i]
+  const match=choice===c.esperada
+  const label=n=>n===0?t('Ninguna de las tres opciones','None of the three options'):c.opciones[n-1]
+  set('sample','«'+c.consulta+'»')
+  set('decision',(model?'Qwen 3.5 · 9B':'Qwen 3 · 4B')+' / '+names[variant]+' · '+(match?t('Coincide','Match'):t('No coincide','Mismatch')))
+  byId('decision').parentNode.dataset.hit=String(match)
+  set('actual',label(choice))
+  byId('actual').lang=choice?'es':document.documentElement.lang
+  const reasons={
+    4:t('Un mensaje sin planos sí sale. El aviso menciona un límite, así que empezaría por el tamaño del adjunto.', 'Email works without the drawings. The size warning points to the attachment limit.'),
+    0:t('El correo llega a la web y ya han descartado los filtros. Revisaría la sincronización del ordenador.', 'Webmail is up to date and filters have been ruled out. I would check desktop sync.'),
+    1:t('El mensaje aparece al buscarlo. Que solo se vean los no leídos apunta a un filtro.', 'Search finds the email. Only unread messages are visible, which suggests a filter.'),
+    3:t('La pregunta es sobre un envío postal. Aquí sí interesa que el modelo descarte las tres opciones.', 'This is about a postal return. Rejecting all three IT checks is appropriate.')
+  }
+  set('interpretation',reasons[i])
+  set('instruction',promptTexts[variant])
+  Array.from(modelButtons).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===model)))
+  Array.from(variants).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===variant)))
+}
+Array.from(modelButtons).forEach((b,j)=>b.onclick=()=>{model=j;replay()})
+Array.from(variants).forEach((b,j)=>{
+  b.textContent=names[j]
+  b.onclick=()=>{variant=j;replay()}
+})
+picker.onchange=replay
+replay()

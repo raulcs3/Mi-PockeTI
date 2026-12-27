@@ -6,7 +6,7 @@
 
 [![Mi PockeTI on mobile, showing guided checks, case history and tools](capturas/portada-en.png)](https://raulcs3.github.io/Mi-PockeTI/en.html)
 
-[**Try a call**](https://raulcs3.github.io/Mi-PockeTI/en.html) · [Watch the 28-second walkthrough](https://raulcs3.github.io/Mi-PockeTI/en.html#video) · [Compare prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en)
+[**Describe a support issue**](https://raulcs3.github.io/Mi-PockeTI/en.html) · [Watch the 28-second walkthrough](https://raulcs3.github.io/Mi-PockeTI/en.html#video) · [Compare prompts](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en)
 
 ## Why I built it
 
@@ -18,7 +18,9 @@ An early version actually told me to ask a caller whether the server was reachab
 
 ## Try it in a minute
 
-The [demo](https://raulcs3.github.io/Mi-PockeTI/en.html) has five fictional calls. Switch between them, undo a choice or copy a summary. Reloading clears your answers.
+In the [demo](https://raulcs3.github.io/Mi-PockeTI/en.html), type “I can’t save the quote”. Then add “I get access denied”. The first step changes because we already know what the warning says.
+
+Use a fictional example or pick one of the five calls. The demo has its own small set of [rules](docs/reglas.js) with [20 tests](evaluacion/demo.test.cjs), runs in your browser and doesn’t connect to Qwen. Reload to clear your answers.
 
 | What the caller says | What I’d check |
 | --- | --- |
@@ -40,6 +42,8 @@ The [tools](capturas/tools-en.png) also help me put numbers in context. If someo
 
 ## How it works
 
+![Offline guides and history on Android. On Windows, Qwen can suggest a check that the app validates. The technician decides.](capturas/arquitectura-en.svg)
+
 - **On the phone**, local rules match a description against 215 guides. When several could fit, I can choose. Each answer determines the next step. This works offline with my PC switched off.
 - **On Windows**, I can use Ollama and Qwen to pick a check from a list. The app validates the choice and displays the guide’s wording. The model cannot execute commands on a caller’s PC.
 - **Before closing**, I ask if the caller can complete the original task. If we need permission or a handoff, the summary records what we’ve already tried.
@@ -50,11 +54,17 @@ The [tools](capturas/tools-en.png) also help me put numbers in context. If someo
 
 “None of the computers at the clinic have internet access” used to open the dental software guide. The word *clinic* carried too much weight.
 
-I ran the same 150 Spanish descriptions through two versions. RC14 opened the expected guide directly in **117** cases. After fixing mistakes, RC15 got **147** direct matches and offered a choice in the other three. I used these examples to tune the rules. Real-world resolution rates are still unknown.
+I ran the same 150 Spanish descriptions through two versions. RC14 opened the expected guide directly in **117** cases. After fixing mistakes, RC15 got **147** direct matches and offered a choice in the other three. I used these examples to tune the rules.
+
+**What about new calls?** I wrote down the expected guide for [50 fresh cases](evaluacion/reserva/README.en.md) before testing. **39** opened the expected guide, ten opened another one and one had no suggestion. One caller had already scanned a document and wanted to find the file. The app pointed to the scanner instead.
+
+Both tests measure the first step. Real-world resolution rates are still unknown.
 
 [Compare versions](https://raulcs3.github.io/Mi-PockeTI/en.html#resultados) · [Check the 150 cases and recalculate the totals](evaluacion/rc15/README.en.md)
 
 ### 2. What happens when I give Qwen more instructions?
+
+In the [interactive comparison](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) keep **9B** selected and switch from **Short** to **Context**, then **Criterion**. These are recorded answers from my PC.
 
 > “Regular emails go through. When I attach the drawings, it says I’m over the limit.”
 
